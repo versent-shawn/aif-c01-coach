@@ -65,3 +65,7 @@ AI-written questions can be wrong. If an answer looks off, challenge it: Claude 
 ## Disclaimer
 
 Not affiliated with or endorsed by Amazon Web Services. AWS and the names of AWS services are trademarks of Amazon.com, Inc. or its affiliates. Exam details change, so confirm the format and scope on the [official certification page](https://aws.amazon.com/certification/certified-ai-practitioner/) before you book.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
